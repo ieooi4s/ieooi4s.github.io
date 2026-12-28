@@ -1,10 +1,59 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="UTF-8">
-<title>Ieo</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L 的小站</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            min-height: 100vh;
+            background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e, #000000);
+            background-size: 400% 400%;
+            animation: gradientMove 12s ease infinite;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: sans-serif;
+        }
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .box {
+            text-align: center;
+            padding: 40px 60px;
+            border: 1px solid rgba(255,255,255,0.15);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 30px rgba(138, 43, 226, 0.35);
+            transition: 0.3s;
+        }
+        .box:hover {
+            box-shadow: 0 0 50px rgba(138, 43, 226, 0.6);
+            transform: scale(1.03);
+        }
+        h1 {
+            color: #fff;
+            font-size: 48px;
+            text-shadow: 0 0 8px #c084fc;
+            margin-bottom: 16px;
+        }
+        p {
+            color: #e5e7eb;
+            font-size: 18px;
+        }
+    </style>
 </head>
 <body>
-<h1>你好，我是 Ieo</h1>
+    <div class="box">
+        <h1>你好，我是 L</h1>
+        <p>欢迎来到我的个人站点 ✦</p>
+    </div>
 </body>
 </html>
